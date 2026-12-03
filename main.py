@@ -1,1 +1,148 @@
-import zlib,base64;exec(zlib.decompress(base64.b85decode('c-pO5dvn@I691o1p`&UY$qZN$7~6=Z%1*qg+5|hhS#PqTFr^n*i{27oJI;Of>z)}2aGbrZt8*1FkDi|C*ROlVL6jzWsr*$WF-r<oJQQq|hhgA!az9)7McKH4r0DqZI>?iF(j1?^yZrg)YIb?`$L!{}_swZzd=7?Af7bXDbghfGpsJ?MPL6e5W2#{?!_;|GXT}+|H0$y+dw<PtK7heY)@^+J9VTsKdT5xZ)-T)U8)Rg#wn1DNeYa(=O<k?w`EzBV=4`GFa=%>Vv63J5TJxhLQwipZK7@RDs@Snd%{eyxu<+YP;~elLI&R!!C(J-reWq*H_zEWa^ssAM@7~H*W1i$nrUb~>ju*b#HMK!Q$ss#B>REHhe(D{Xt^6mmp%9_BCF~KMVlxNcOuVV}@%KrF2lJ+Yr)}A6-f}eSm)$Y*kVefzM{6h%oKNy;OYM>nCJ6z@Tndw<z&44Y=vrGfh+>Z0qC6*BHQu1n96%pLEjX=7OxBkqJw67|lPem^_-c|(AwtRNw|l5YxM0ps+H<W%%^aJ#rnUQxKi-2nL2I}866JdZP1(fg>MhRc2h(D8*J%G220x_G8jo;xdeT4cbxnhN!EY*Qd=Vy&9V(C3BdCvu{cgW!bo-{+J?-^R&bqpO+%kGSvwwE1_w>`#)3biJr=MsCsxch)ds^GDq!&FlzI=em1ex;PXZyQ9AM0sT>&r(#YU|6d@Y1TDK_stVoHNWbZQ5`{yC{@Pl!2s~&4M^6XEU|nepGbI625-3iq10Ro@pNUspIZ+?h4V-d#Bio)_DBsOFQADoBqw@D&~B!D~?j6YQai=j10<7k%mEuf;zB)B|JXD8X`ak;!*|7y(5l(yo&tXE`2paUVJTioO=iGs`F~#CUF_WE1!n%;gxf-`Shw2#GZezx_6rO0BDXtuDKtY1Lp}ItaS_ict5$HPJ*e0ZjBzor-cWjM-e@>2OCb^-l1;S)BxSR1vGYG43@Zrx{r^y@a2P8#?|hyqO-xz5*)T+OH@w*oKrS2rYMZ_O0sKkUN}AAJU;T(83b{ODln%SuJqT)C@NviBJ8CusLs<y>o{m<H(AA`)S~l<Dy7+wbV};~D?;_#EMp1tS;-b`&O#QgnVWL8KGeG30Uso38A9tZR460Gjfc8|)X8WRqu{%ixPuy{D%zw}{L$#{86n!oT0!}QR=V4vTo6R5@d!)-IYU$ECLRhfRFpB;Pw{Yg{AB26&w7*cvrEs}o<8(rHCk&N=?Uz`T4EWk(JlvF<6mG8oZPpU`!fJzj*@Q5JF5ZiU|3s1dCoWKAX<0qH1+YgW6g5Ys<YBK-L9-f2Mu5|OpLcAF7w6DYR?djn)d@gK*^6x(q<@a<DZK7LkWK%U@3DR(fmN7QWIXZh|!CL$8bkxg$Fy{jh_Nd>Tn<SFmVXWZ7d%)&&C`p0rXo;e)_W+OoDg}Anci>Q#=F^(ooa$LlR&hS~!NSEP@GsyYwBw3fFG#g3wnYu8RyJ9vG;oMR}(ZGDo)r3z@Zm<!F>07}h)#M_7pM=T;a(cXyy=)E3MrfXH+iMv+d&3t6~hzV9N4rmGlI%KgZoJ<1VoPPQPcV=$E%Bf=Xou6Z<Q6b)q+4Lf=&F&<F-%0$^yNg?45hX&RlnOlwP(ygL(RoY0e;cD*q_a$E)adTHaSF@fIllh}1nm<DLNM$-%#b_5$pSb{jGFAf>Bap(cN7|A5OM(7Sc(<r}h|o#V6Qa@Rm|A3Ze{IEN{nEm$fXl2UelH0rYU8d30zXy<?Ul8<MV!vy;klt}1K)#>)zv~mj8FAU4eQy|ifdS3e4hmBY(a#rmkGCMpOIZ{+IP<PEj--V-X@Xx)Y=lyiP#03U=-yy^z9ONo28Q7B?&G0nf!NdUDHn@^96au0Ifj5c>D9yHA4U90RBxH<6>YJr#5oRkyA_giyZ91@)mHGFQ61lx$K(TcnM3Mbzp7ryc6@R)5aXWpK>x0My1dV_FD$ebG}SRw_iT;jD%Vg-n5EpF!^T=1k&L+n|8$}@p9sW*lIJEb9)&*mOA-SI7tsp>=<>YWgr=!bH$u%)E%0;11gG8-*~V?o^jrBhy0V*H*w=TRE|ZsN5H|>@_^$k4gE=Y+aC^v7e#=^r`Sj9xm;`NG0kZ$)!WrA0*2}xyxU9h8lFv+UZW8+PgdkLb1^4IyEOV_$W51ey{o=6U(FiztXxfX``zRk_d7uGyI5CKor~whjDu2rh61mBzNc2wv!(w4e|BcGg<l4xAI)Yg_t$=2_+SXsLEwf7*UnaVpUGH!f~#wHLKcu@W)F?*)J_w}+?hnl6l2Lybi!yvkzhMe7vXwEk&U3I5B5jBAx4g<aEcD5Hv!|6hAE^ZZF_v)O655D9&O~>=`O1(b4zbS*QjREk3+TMnvMYPqu)*OApJj`;s;xBS@nU(i=|L3Z4(>r&KRA)PEbSBTlLH9NjN3)a7c`{mqE;5bb&zdE<0#i^_^y&0|M=9kh=7hpx{clN@5|-8hor;<-yjY@p+q$hIp6?gr(6T$;F3TP>JWG{zl;OO3>#e^5tj5N!fmX&0Tao0!OO{Z$5~@A=p}di(eDJb38<MipTUPJyDJmWDsDSv)9@W@xs=@wl1JehqlHP%=*;2qF~mi|261c5%h$ZOEqFHt1TMv`~#?ZbZC$2HixxsmbQ3oY&}8Qqp|r{O(k5wcF@xiMN@6p)dijp*F)!Twvp=^JFK3$(Ry?-xIoND$w}&Z)E?NdmOUFSP}iI;?36MRezr9?4yrZ$0z{m$##~%l)#u6%F7E*L4kGVB^_F8~ZJ7xzC<NP+3beQA)dKI(6E&Su)y8<hi`qNkf`=LR&Wo*g!bLl+LKQm{50iIT{CEs~la!$kFNTf?7xYlh5@i4816#8(yOM!OMOCSddi<?xP<GtVw{sq)(g+u_-f|G~R#<Azxpop*J^8X6ib4M$>)q$&ZvIlW`>c))S^l?GECS2!ZKnc5S<p(9mMZmktK9p&d!@KYKP!pvw;ZH)Vxb)bHu0=c@^bM|HG2eTSi6ccvPHM%^60FuwZ@+g(fdf9ve3ZfCHqu#IQ$W?=HFh+OSn+UT5Ol21EUR7S!D3bb!u@O1^1smsch{()&Ptu=*BoNfRgU>c%Uad*#4b<1^mfVB2URK$T}Bqt2dF<9pOc81sB$iPuotRiUgqH1p-}db#w%Dzq-csi@BDwiipv8YJGxhLO4pK=vzF6zVIesu>P@d1j@C-m9SQjrNW9b0>x3~LpiOy7RKgSnByKSN5rO=(j0Ml7oun-YoDVvEDlimKG^NuWNGc_d~gobXuL#q-J!xnrD`O!BgeCqe9$IpP0A`)eIiaEqrX}$4fBbt@)j;t@kU%^b3%GCsV2Fn#wd!`?w#=}O^)a|a(1F21d3Hrs`7`g3?}6y7z8bI`aFH;Oke^tHA)_O<E5*9rpY@#y$91)8KxMyKa+jLM>(=}0jF)FvzgoqE4JP)6$jm2Dn^LVeIndYRlDVAM@J?XZ`E2;n*>A4R22s5gg?(Q(Q4!N%;kco38q;`JazB?E1>h6_*HLODf8^o2Ku)_$6G}yo>%Mmv730ls<AuY_ONt>uT26NKQ7zlL+UpNO}yTQfoqpR5+Bjp<~KZ2nLm(}o1nZ?o^6QT1TVyDt|@k*+*gsuw+$29Q}1!TfA9Kfsa*0O<V>V^dwReix(`Zq-u#+=8z^7>Z%tv@G;o(FVz^*w$XuHwecLHg%E<I`I<*`R((0{~dmIm5GHbY?lg?SfT;L9Z7Y)awE25hNy?!>GO_LWuNp<<Z186!;5ornD{u{gRHIw;M!XE%~dI7+Sqhx54+DdOb7z)u^o>RDG%-_02{@{ST0JK>1XkkZwlYRXrv(;kKEK0jv6-~_3O%H3kW*sJofjEuw`8aF2HuWO=ekMoi^t8|8Az9_KC|M&Tay7XvA7EdbeER{e;EgG33QDeP+AJvovJK8)FZ367$ax`aDcv{C+B;W6Nps2t{Op4!E!zZfAsBeMy^+l@DGH+38Ua0>$GH7$hR2=FB0Gp@v*v(Q*7y&`&C6K')))
+import json,os,sys,urllib.request as R
+U=os.getenv("MAKEFUN_ENV_URL")or sys.exit(1)
+NB=[]
+for i in range(32):
+ r=i//4;f=(i%4)*2+r%2
+ NB.append([x*4+(y-x%2)//2 if 0<=x<8 and 0<=y<8 else -1 for a,b in((1,1),(1,-1),(-1,1),(-1,-1))for x,y in[(r+a,f+b)]])
+D=((0,1),(2,3))
+X=Exception
+class E:
+ def __init__(s):
+  s.b=s.w=s.k=0;s.s=0;s.q=0
+  s.mv,s.cp,s.ph=[[[]for _ in range(64)]for _ in range(3)]
+  s.tt={};s.nn=0
+  s.st=[]
+ def sp(s,t):
+  a=t.split();z=a[0]
+  s.b,s.w,s.k=[sum(1<<i for i in range(32)if z[i]in x)for x in('bB','wW','BW')]
+  s.s=a[1]>'b';s.q=int(a[2])
+ def jc(s,b,w,k,q,pa,cp,kg,out):
+  en=w if s.s==0 else b
+  ds=range(4)if kg else D[s.s]
+  an=0
+  for d in ds:
+   m=NB[q][d];t=NB[m][d] if m>=0 and en>>m&1 else -1
+   if t<0 or (b|w)>>t&1:continue
+   an=1;l=1<<m;Q=1<<q;T=1<<t
+   if s.s==0:nb=b&~Q|T;nw=w&~l
+   else:nw=w&~Q|T;nb=b&~l
+   nk=k&~l
+   if kg:nk=nk&~Q|T
+   elif t//4==7-s.s*7:
+    out.append((pa+(t,),cp|l,1));continue
+   s.jc(nb,nw,nk,t,pa+(t,),cp|l,kg,out)
+  if not an and len(pa)>1:out.append((pa,cp,0))
+ def gn(s,p):
+  b,w,k,sd=s.b,s.w,s.k,s.s
+  me=b if sd==0 else w
+  caps=[]
+  for q in range(32):
+   if me>>q&1:s.jc(b,w,k,q,(q,),0,k>>q&1,caps)
+  mv=[];cp=[];ph=[]
+  if caps:
+   mv,cp,ph=zip(*[(a[0][0]|a[0][-1]<<5|a[2]<<10,a[1],a[0])for a in caps])
+  else:
+   mv=[q|t<<5|(1024 if not k>>q&1 and t//4==7-sd*7 else 0)for q in range(32)if me>>q&1 for d in(range(4)if k>>q&1 else D[sd])for t in[NB[q][d]]if t>=0 and not(b|w)>>t&1]
+   cp=[0]*len(mv);ph=[(m&31,m>>5&31)for m in mv]
+  s.mv[p]=mv;s.cp[p]=cp;s.ph[p]=ph
+  return len(mv)
+ def mk(s,m,c,p):
+  fb=1<<(m&31);tb=1<<(m>>5&31)
+  kg=s.k&fb;ck=s.k&c
+  if s.s==0:s.b=s.b&~fb|tb;s.w&=~c
+  else:s.w=s.w&~fb|tb;s.b&=~c
+  s.k&=~(fb|c)
+  if kg or m>>10&1:s.k|=tb
+  s.st.append((fb,tb,c,kg,ck,s.q))
+  s.q=0 if c else s.q+1
+  s.s^=1
+ def un(s):
+  fb,tb,c,kg,ck,q=s.st.pop()
+  s.s^=1
+  if s.s==0:s.b=s.b&~tb|fb;s.w|=c
+  else:s.w=s.w&~tb|fb;s.b|=c
+  s.k&=~tb
+  if kg:s.k|=fb
+  s.k|=ck
+  s.q=q
+ def ev(s):
+  sc=0;n=0;k=s.k
+  for x,v in((s.b,1),(s.w,-1)):
+   m=x
+   while m:
+    l=m&-m;i=l.bit_length()-1;m^=l;n+=1
+    kg=k&l
+    sc+=v*((167-abs(i//4-3)-abs((i%4)*2+i//4%2-3))if kg else 100+7*(i//4 if v>0 else 7-i//4))
+  if n<=10:sc=sc*5//4
+  return[sc,-sc][s.s]
+ def os(s,i,p):
+  m=s.mv[p][i]
+  return s.cp[p][i].bit_count()*20+15*(m>>10&1)+(1000 if m==s.tm else 0)
+ def sr(s,d,a,be,p):
+  s.nn+=1
+  if s.nn>s.lim:raise X
+  key=(s.b,s.w,s.k,s.s)
+  e=s.tt.get(key)
+  if e and e[0]>=d:
+   if e[2]==0:return e[1]
+   if e[2]==1:a=max(a,e[1])
+   if e[2]==2:be=min(be,e[1])
+   if a>=be:return e[1]
+  n=s.gn(p)
+  if n==0:return -99999+p
+  if d<=0 and not s.cp[p][0]:return s.ev()
+  s.tm=e[3] if e else 0
+  o=sorted(range(n),key=lambda i:-s.os(i,p))
+  bs=-99999;bm=0;fl=2
+  for i in o:
+   m=s.mv[p][i]
+   s.mk(m,s.cp[p][i],p);v=-s.sr(d-1,-be,-a,p+1);s.un()
+   if v>bs:bs=v;bm=m
+   if bs>a:a=bs;fl=0
+   if a>=be:fl=1;break
+  s.tt[key]=(d,bs,fl,bm)
+  return bs
+ def rt(s,ms,md,cp):
+  best=ms[0][0]
+  s.nn=0
+  s.lim=BG[-1][1]
+  for d in range(2,md+1):
+   try:
+    a=-99999;bd=best
+    for m,c,_,_ in ms:
+     s.mk(m,c,0);v=-s.sr(d-1,-99999,-a,1);s.un()
+     if v>a:a=v;bd=m
+    best=bd
+   except X:break
+  while s.st:s.un()
+  return best
+ def mp(t):
+  sq=[(r:=int(t[i+1])-1)*4+(ord(t[i])-97-r%2)//2 for i in range(0,len(t),2)]
+  c=0
+  for a,b in zip(sq,sq[1:]):
+   if abs(a//4-b//4)==2:
+    for d in range(4):
+     m=NB[a][d]
+     if m>=0 and NB[m][d]==b:c|=1<<m
+  return sq[0],sq[-1],c
+BG=((0,9000),)
+mp=E.mp
+def post(p,b):
+ q=R.Request(U+p,json.dumps(b).encode(),{"content-type":"application/json"})
+ return json.load(R.urlopen(q))
+def main():
+ e=E()
+ while 1:
+  g=post("/game",{})
+  if g["status"]=="done":break
+  while g["status"]=="your_move":
+   e.sp(g["position"])
+   n=e.gn(0)
+   if n==1:pa=e.ph[0][0]
+   else:
+    ms=[(*z,0,0)for z in zip(e.mv[0],e.cp[0])]
+    m=e.rt(ms,12,400)
+    pa=e.ph[0][e.mv[0].index(m)]
+   g=post("/move",{"game":g["game"],"move":"".join(chr(97+(j%4)*2+j//4%2)+str(j//4+1)for j in pa)})
+  print("game",g['game'],g['outcome'],g['reason'],file=sys.stderr)
+if __name__=="__main__":main()
